@@ -1,0 +1,1 @@
+Place loans_full_schema.csv in this folder before training.
